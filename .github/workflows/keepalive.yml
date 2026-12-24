@@ -51,5 +51,7 @@ jobs:
           SUPABASE_TOKEN_ORAN_TIREX_GMAIL_COM: ${{ secrets.SUPABASE_TOKEN_ORAN_TIREX_GMAIL_COM }}
           SUPABASE_KEY_CARGOLINK: ${{ secrets.SUPABASE_KEY_CARGOLINK }}
           SUPABASE_TOKEN_CONNACRI1_GMAIL_COM: ${{ secrets.SUPABASE_TOKEN_CONNACRI1_GMAIL_COM }}
+          SUPABASE_KEY_POS_PLOMBERIE: ${{ secrets.SUPABASE_KEY_POS_PLOMBERIE }}
+          SUPABASE_KEY_PULSECLUB: ${{ secrets.SUPABASE_KEY_PULSECLUB }}
         run: |
           python3 scripts/keepalive.py ping --config projects.json --project "${{ inputs.project }}"
